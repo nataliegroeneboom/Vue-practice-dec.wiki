@@ -2,3 +2,4 @@
 * [v-on](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section3)
 * [v-if and v-else](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section3-1)
 * [v-model](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section3-2)
+* [v-model with other tags](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section3-3)
