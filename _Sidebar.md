@@ -15,3 +15,4 @@
 * [sending data out of a component](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section6.1)
 * [sending multiple values from component](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section6.2)
 * [using an original event on component tags](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section6.3)
+* [Vue watch](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8)
