@@ -11,3 +11,4 @@
 * [vue practice example](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section5)
 * [vue components](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section6)
 * [sending data out of a component](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section6.1)
+* [sending multiple values from component](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section6.2)
