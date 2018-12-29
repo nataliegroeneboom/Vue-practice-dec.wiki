@@ -6,3 +6,4 @@
 * [combining v-for, v-bind and v-model](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section3-4)
 * [vue options: filter](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section4)
 * [computed](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section4.1)
+* [Controlling CSS with v-bind](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section4.2)
