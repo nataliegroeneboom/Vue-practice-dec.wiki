@@ -1,3 +1,3 @@
-**Vue: Learning path **
+**Vue: Learning path**
 * [v-on](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section3)
 * [v-if and v-else](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section3-1)
