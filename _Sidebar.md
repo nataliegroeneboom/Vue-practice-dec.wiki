@@ -18,3 +18,4 @@
 * [Vue watch](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8)
 * [Template property inside vue instance](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.1)
 * [$parent and $child](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.2)
+* [$data, $props, $el and $options](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.3)
