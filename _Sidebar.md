@@ -17,5 +17,6 @@
 * [using an original event on component tags](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section6.3)
 * [Vue watch](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8)
 * [Template property inside vue instance](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.1)
+**Vue API**
 * [$parent and $child](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.2)
 * [$data, $props, $el and $options](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.3)
