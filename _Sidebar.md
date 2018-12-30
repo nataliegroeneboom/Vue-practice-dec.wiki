@@ -24,3 +24,4 @@
 * [$watch](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.4)
 * [$set and $delete](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.5)
 * [Event Methods - $on and $once](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.6)
+* [$mount, extend method](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.7)
