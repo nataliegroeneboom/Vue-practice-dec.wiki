@@ -23,3 +23,4 @@
 * [$data, $props, $el and $options](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.3)
 * [$watch](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.4)
 * [$set and $delete](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.5)
+* [Event Methods - $on and $once](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.6)
