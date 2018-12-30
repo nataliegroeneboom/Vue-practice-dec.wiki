@@ -28,4 +28,4 @@
 * [lifecycle hooks and nextTick](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section8.8)
 
 **Vue: Adding Transition Effects**
-* [vue transition effect])https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section9)
+* [Vue transition effect](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section9)
