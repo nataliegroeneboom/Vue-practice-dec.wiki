@@ -33,3 +33,5 @@
 * [Vue transition with javascript](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section9.2)
 
 **Vue: Render Function**
+* [Creating tags with render function](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section10)
+* [Sending data with Render](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section10.1)
