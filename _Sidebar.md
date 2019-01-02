@@ -29,3 +29,5 @@
 
 **Vue: Adding Transition Effects**
 * [Vue transition effect](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section9)
+* [Vue transition with animate.css](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section9.1)
+* [Vue transition with javascript](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section9.2)
