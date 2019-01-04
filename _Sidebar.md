@@ -41,3 +41,4 @@
 * [Vue Custom Directive Shortcut](https://github.com/nataliegroeneboom/Vue-practice-dec/tree/section11.1)
 
 **Vue: Mixins**
+* [Vue Mixin example]()
